@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>ViewXFileDocTools</AssemblyName>
+    <RootNamespace>ViewXFileDocTools</RootNamespace>
+    <Deterministic>true</Deterministic>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <Prefer32Bit>true</Prefer32Bit>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+
+  <!--
+    ClearScada.Client is deliberately NOT referenced: ViewXFileDocTools has to build on a machine without
+    Geo SCADA Expert installed. The client is loaded at run time by ClearScadaClient.cs, which
+    finds it through VIEWXFILEDOC_CLIENT_DIR or the default installation directory.
+  -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\ScxStorage\ScxStorage.csproj" />
+    <ProjectReference Include="..\ViewXApp\ViewXApp.csproj" />
+  </ItemGroup>
+
+</Project>

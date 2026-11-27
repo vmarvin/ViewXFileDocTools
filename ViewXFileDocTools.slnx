@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ScxStorage/ScxStorage.csproj" />
+  <Project Path="ViewXApp/ViewXApp.csproj" />
+  <Project Path="ViewXFileDocTools/ViewXFileDocTools.csproj" />
+  <Project Path="tools/ViewXGen/ViewXGen.csproj" />
+</Solution>

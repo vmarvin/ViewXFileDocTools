@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>ViewXApp</AssemblyName>
+    <RootNamespace>Serck</RootNamespace>
+    <Deterministic>true</Deterministic>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <Product>ViewX Application</Product>
+    <Description>Managed re-implementation of the Serck Controls ViewX Object Library (Serck.ViewXApplication) on top of ScxStorage.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ScxStorage\ScxStorage.csproj" />
+  </ItemGroup>
+
+</Project>

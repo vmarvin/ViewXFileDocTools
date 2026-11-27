@@ -1,0 +1,12 @@
+# build output
+bin/
+obj/
+samples/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# generated type-library import (regenerate with TlbImp + ViewXGen, see ViewXApp/README.md)
+interop/
